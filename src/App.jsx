@@ -7,6 +7,8 @@ import Skills from './components/Skills'
 import Achievements from './components/Achievements'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import Spotlight from './components/Spotlight'
+import SideRails from './components/SideRails'
 import { useTheme } from './hooks/useTheme'
 
 function App() {
@@ -14,7 +16,9 @@ function App() {
 
   return (
     <div className="min-h-screen">
+      <Spotlight />
       <Navbar theme={theme} toggleTheme={toggleTheme} />
+      <SideRails />
       <main>
         <Hero />
         <About />
